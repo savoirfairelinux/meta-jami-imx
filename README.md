@@ -1,5 +1,4 @@
-meta-jami-imx
-=============
+# meta-jami-imx
 
 This layer provides support for the open-source communication platform Jami on
 i.MX 6 (src: https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i-mx-applications-processors/i-mx-6-processors:IMX6X_SERIES).
@@ -12,8 +11,8 @@ To use Jami on i.MX 6, add jami-client-qt to your IMAGE_INSTALL.
 
         IMAGE_INSTALL += "jami-client-qt"
 
-Dependencies
-------------
+## Dependencies
+
 This layer depends on:
 
 URI: git@github.com:openembedded/bitbake.git
@@ -54,18 +53,15 @@ branch: master
 revision: HEAD
 prio: default
 
-Community / Collaboration
--------------------------
+## Community/Collaboration
 
 Repository: https://github.com/savoirfairelinux/meta-jami-imx
 
-Maintenance
------------
+## Maintenance
 
 Send pull requests, patches, comments, or questions on GitHub.
 
-License
--------
+## License
 
 All metadata is GPL-3.0 licensed unless otherwise stated. Source code included
 in the tree for individual recipes is under the LICENSE stated in each recipe
